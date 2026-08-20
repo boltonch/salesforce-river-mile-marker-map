@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Waterway__c</fullName>
+    <deleteConstraint>Restrict</deleteConstraint>
+    <description>Normalized river, lake, canal, channel, or waterway segment containing this marker.</description>
+    <label>Waterway</label>
+    <referenceTo>Waterway__c</referenceTo>
+    <relationshipLabel>River Mile Markers</relationshipLabel>
+    <relationshipName>River_Mile_Markers</relationshipName>
+    <required>true</required>
+    <trackHistory>true</trackHistory>
+    <type>Lookup</type>
+</CustomField>

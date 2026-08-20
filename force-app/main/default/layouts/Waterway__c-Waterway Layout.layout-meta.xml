@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Layout xmlns="http://soap.sforce.com/2006/04/metadata">
+    <layoutSections>
+        <customLabel>false</customLabel>
+        <detailHeading>true</detailHeading>
+        <editHeading>true</editHeading>
+        <label>Waterway Information</label>
+        <layoutColumns>
+            <layoutItems><behavior>Required</behavior><field>Name</field></layoutItems>
+            <layoutItems><behavior>Required</behavior><field>External_Key__c</field></layoutItems>
+            <layoutItems><behavior>Required</behavior><field>Source_Name__c</field></layoutItems>
+            <layoutItems><behavior>Required</behavior><field>Source__c</field></layoutItems>
+        </layoutColumns>
+        <layoutColumns>
+            <layoutItems><behavior>Required</behavior><field>Waterway_Code__c</field></layoutItems>
+            <layoutItems><behavior>Edit</behavior><field>Waterway_Number__c</field></layoutItems>
+            <layoutItems><behavior>Edit</behavior><field>Active__c</field></layoutItems>
+            <layoutItems><behavior>Readonly</behavior><field>LastModifiedById</field></layoutItems>
+        </layoutColumns>
+        <style>TwoColumnsTopToBottom</style>
+    </layoutSections>
+    <relatedLists><fields>NAME</fields><fields>Mile__c</fields><fields>Data_Quality_Status__c</fields><relatedList>River_Mile_Marker__c.Waterway__c</relatedList></relatedLists>
+    <showEmailCheckbox>false</showEmailCheckbox>
+    <showHighlightsPanel>true</showHighlightsPanel>
+    <showInteractionLogPanel>false</showInteractionLogPanel>
+    <showRunAssignmentRulesCheckbox>false</showRunAssignmentRulesCheckbox>
+    <showSubmitAndAttachButton>false</showSubmitAndAttachButton>
+</Layout>

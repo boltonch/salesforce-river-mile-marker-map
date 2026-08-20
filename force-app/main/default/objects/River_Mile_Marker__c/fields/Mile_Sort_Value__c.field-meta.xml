@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Mile_Sort_Value__c</fullName>
+    <description>Technical numeric version of the text Mile value for numeric sorting, range filtering, and reporting. Keep the visible Mile field as text.</description>
+    <formula>VALUE(Mile__c)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Mile Sort Value</label>
+    <precision>10</precision>
+    <required>false</required>
+    <scale>3</scale>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

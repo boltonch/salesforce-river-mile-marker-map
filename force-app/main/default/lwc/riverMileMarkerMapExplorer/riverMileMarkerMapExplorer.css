@@ -1,0 +1,51 @@
+.filters {
+    display: grid;
+    grid-template-columns: minmax(16rem, 2fr) minmax(9rem, 1fr) minmax(9rem, 1fr) auto;
+    gap: 0.75rem;
+    align-items: end;
+}
+
+.filter-actions {
+    display: flex;
+    gap: 0.5rem;
+    padding-bottom: 0.125rem;
+}
+
+.marker-map {
+    display: block;
+    height: 36rem;
+}
+
+.result-bar {
+    font-weight: 600;
+}
+
+.empty-state {
+    text-align: center;
+    color: var(--lwc-colorTextWeak, #5c5c5c);
+}
+
+.selected-marker {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+}
+
+@media (max-width: 64rem) {
+    .filters {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 48rem) {
+    .filters {
+        grid-template-columns: 1fr;
+    }
+
+    .filter-actions,
+    .selected-marker {
+        align-items: stretch;
+        flex-direction: column;
+    }
+}
